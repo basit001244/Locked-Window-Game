@@ -1,0 +1,109 @@
+print("LOCKED WINDOW.\n")
+
+name = input("Choose an username: ")
+print("Hello,", name)
+
+game_start = input("Would you like to start the game? (Yes/No): ").lower().strip()
+
+if game_start == "yes":
+    print("The Game has started. Only your answers matter. Choose wisely.......\n")
+
+    print("You wake up in a dark room with the light source of only a candle.\n")
+    print("You hear noises from both the window and door, but something inside you tells you to check the window first.\n")
+
+    door_window = input("I will check the (door/window) first: ").strip().lower()
+
+    if door_window == "window":
+        print("You start walking towards the window.\n")
+        print("You see a shadow. It looks like a construction worker with a creepy face. Blood streaming down his face.\n")
+
+        window = input("What do you do now? (Run/Stare): ").strip().lower()
+
+        if window == "stare":
+            print("You have dared to look at it. The creature looks back at you, slowly whispering your name.....\n")
+            print("You have dared to look at me, either you die or you live, you mush know what am i, i have keys but no locks")
+            ridd = input("What is it?:").strip().lower()
+
+            if ridd == "piano":
+                print("You have teleported to your original house, where you remember being.")
+                print("Game ends. Good ending.")
+                print("Ending no. 1/5. Try getting all endings")
+            else:
+                print("You start feeling cold....Until you cant hear your hearbeat anymore")
+                print("Game ends. Death ending.")
+                print("Ending no. 2/5. Try getting all endings")
+
+        else:
+            print("You run away back to the room.\n")
+            print("You feel the room getting colder and colder every second,\n")
+            print("You think you need to escape first because the room is turning colder and colder.\n")
+
+            print("You feel like you are missing something.\n")
+            print("You see theres only a key and a candle. You thought you found the key to the lock, but there was no lock.\n")
+
+            # items
+            key = False
+            candle = False
+
+            pickup = input("Do you want to pick up the key and the candle?:(Yes/No)").strip().lower()
+            if pickup == "yes":
+                key = True
+                candle = True
+                print("\nYou picked up the key and candle.\n")
+
+            # Escape through wall
+            print("You see a weak wall with cracks.")
+            print("You can either use the key or the candle to escape.")
+
+            if key and candle:
+                print("\nYou light the candle and notice soft spot in the wall.")
+                print("You use the key to push the wall and see a train station inside the wall.")
+                print("You see a train.\n")
+                print("You examine the train just to realize it being perfectly fine.\n")
+                print("Without thinking twice, you start the train.\n")
+                print("After some time you finally see the bright sun.")
+                print("Game ends. Train ending.")
+                print("Ending no. 5/5. Try getting all endings")
+            else:
+                print("You don\’t have the necessary items.\n")
+                print("The wall remains solid. You are trapped.\n")
+                print("Eventually it gets so cold until you die of freezing which was sped up by starvation.\n")
+                print("Game ends. Trapped ending.")
+                print("Ending no. 4/5. Try getting all endings")
+
+    else:
+        print("You start walking towards the door.\n")
+        print("The door is locked... but you hear scratching from behind it.\n")
+        print("You see a code pad. It looks like it contains 3 digit.")
+
+        code = input("You must guess the code for an escape:").strip()
+        if code == "001":
+            print("You got it correct. You may leave")
+            print("Game ends. Escape ending.")
+            print("Ending no. 3/5. Try getting all endings")
+        else:
+            print("Wrong code. 2/3 chances left")
+            print("The room grows colder")
+
+            code = input("Code:").strip()
+            if code == "001":
+                print("You got it correct. You may leave")
+                print("Game ends. Escape ending.")
+                print("Ending no. 3/5. Try getting all endings")
+            else:
+                print("Wrong code. 1/3 chances left")
+                print("The room grows colder and colder")
+
+                code = input("Code:").strip()
+                if code == "001":
+                    print("You got it correct. You may leave")
+                    print("Game ends. Escape ending.")
+                    print("Ending no. 3/5. Try getting all endings")
+                else:
+                    print("Wrong code. 0/3 chances left")
+                    print("The room grows more cold. So cold that you turn full white")
+                    print("Game ends. Freeze ending.")
+                    print("Ending no. 4/5. Try getting all endings")
+
+else:
+    print("Maybe next time. The window stays locked.....")
